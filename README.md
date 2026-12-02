@@ -15,7 +15,7 @@ Raman</a></h1>
 
 - 🤝 I’m available for freelancing.
 
-- 🌱 I’m currently learning Python && data analysis
+- 🌱 I’m currently learning Java, SpringBoot && data analysis.
 <br>
 <br><br><br>
 
